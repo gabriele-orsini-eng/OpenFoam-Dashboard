@@ -1,6 +1,6 @@
 # OpenFOAM Dashboard
 
-As a personal project, I tried to improve my Python skills while partially replicating the Star-ccm+ experience I'm used to in an open-source environment. The results is a lightweight desktop dashboard (Python + CustomTkinter) to launch an OpenFOAM solver and monitor it in real time: live residuals, force coefficients, probes and the resources of your machine.
+As a personal project, I had the goal to improve my Python skills while partially replicating the Star-ccm+ experience I'm used to in an open-source environment. The result is a lightweight desktop dashboard (Python + CustomTkinter) to launch an OpenFOAM solver and monitor it in real time: live residuals, force coefficients, probes and the resources of your machine.
 
 ![OpenFOAM Dashboard Demo](demo.gif)
 
